@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avix | Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 100vh;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #00e5ff;
+        }
+
+        h2 {
+            color: #bb86fc;
+            margin-bottom: 10px;
+        }
+
+        p {
+            max-width: 600px;
+            line-height: 1.6;
+            margin: 10px auto;
+        }
+
+        .card {
+            background: #1e1e1e;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            background-color: #00e5ff;
+            color: #000;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #03dac5;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Hi, I'm Avix 👋</h1>
+        <h2>14 Years Old | Future Coder & Linguist</h2>
+        <p>
+            I love learning new things every day. Currently, I'm diving deep into the world of coding and exploring the beauty of the Japanese language. My dream is to become a skilled software developer while also mastering Japanese.
+        </p>
+        <p>
+            Skills I'm learning: HTML, CSS, JavaScript, Python, and Japanese (日本語).
+        </p>
+        <button class="btn" onclick="alert('Thanks for visiting my portfolio! 🚀')">Say Hi</button>
+    </div>
+</body>
+</html>
